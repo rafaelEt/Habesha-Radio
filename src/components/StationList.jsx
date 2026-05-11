@@ -47,10 +47,10 @@ export default function StationList({ onSelect }) {
 
         <h1 className="text-5xl font-black mb-4 tracking-tighter leading-none">
           Habesha
-          <span className="text-[var(--gold)]"> FM</span>
+          <span className="text-[var(--gold)]"> Radio</span>
         </h1>
         <p className="text-lg text-muted max-w-md leading-relaxed font-medium">
-          The lion's frequency. Experience Ethiopia’s premier digital broadcast collection.
+          Experience Ethiopia’s best radio broadcast collection.
         </p>
 
         <div className="mt-10 flex items-center gap-6">
