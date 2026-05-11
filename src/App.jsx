@@ -14,7 +14,7 @@ export default function App() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', background: 'var(--bg)' }}>
+    <div style={{ height: '100vh', overflow: 'hidden', background: 'var(--bg)' }}>
       {/* Subtle grid background */}
       <div style={{
         position: 'fixed',
